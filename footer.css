@@ -1,0 +1,22 @@
+footer {
+    height: 60px; /* Altura do footer */
+    background-color: #add8e6; /* Cor de fundo do footer */
+    text-align: center; /* Centraliza o texto */
+    padding: 0; /* Zera o espaçamento interno do footer */
+    position: fixed; /* Fixa o footer na parte inferior */
+    bottom: 0; /* Posiciona o footer na parte inferior da página */
+    left: 0; /* Alinha o footer à esquerda */
+    right: 0; /* Alinha o footer à direita */
+}
+
+footer p {
+    font-size: 0.8rem; /* Tamanho da fonte reduzido para dispositivos móveis */
+    margin: 0; /* Remove margens do parágrafo */
+}
+
+/* Consulta de mídia para telas menores */
+@media (max-width: 600px) {
+    footer p {
+        font-size: 0.7rem; /* Tamanho da fonte ainda menor em telas pequenas */
+    }
+}

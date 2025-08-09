@@ -1,0 +1,9 @@
+/* Styles for the forgot password page */
+body {
+    margin: 0; /* Remove default body margins */
+    padding-bottom: 80px; /* Add bottom padding for footer */
+}
+
+.main-content {
+    margin-top: 80px; /* Margin top to avoid overlap with fixed header */
+}

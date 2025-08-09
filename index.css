@@ -1,0 +1,8 @@
+body {
+    margin: 0; /* Remove margens padrão do body */
+    padding-bottom: 80px; /* Adiciona espaço inferior para o conteúdo não ser coberto pelo footer */
+}
+
+.main-content {
+    margin-top: 80px; /* Margem superior igual à altura do cabeçalho */
+}

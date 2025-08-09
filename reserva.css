@@ -1,0 +1,51 @@
+body {
+    margin: 0; /* Remove margens padrão do body */
+    padding-bottom: 80px; /* Adiciona espaço inferior para o conteúdo não ser coberto pelo footer */
+}
+
+.main-content {
+    margin-top: 80px; /* Margem superior igual à altura do cabeçalho */
+}
+
+.card-container {
+    width: 200px; /* Largura fixa para o card */
+}
+
+.card-img-top {
+    width: 100%; /* A imagem ocupará 100% da largura do card */
+    height: 200px; /* Altura fixa para a imagem */
+    object-fit: contain; /* A imagem é redimensionada para caber dentro do contêiner mantendo suas proporções originais. Pode haver espaços vazios ao redor da imagem. */
+}
+
+.small-text {
+    font-size: 0.8rem; /* Tamanho de fonte menor */
+    color: #555; /* Cor mais suave para o texto */
+    margin: 2px 0; /* Margem superior e inferior reduzida */
+}
+
+.btn-reservar {
+    margin-top: 10px; /* Margem superior maior para o botão */
+}
+
+.card-horizontal {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    max-width: 100%;
+    border: 1px solid rgba(0,0,0,.125);
+    border-radius: 0.25rem;
+}
+
+.card-horizontal img {
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+    border-top-left-radius: 0.25rem;
+    border-bottom-left-radius: 0.25rem;
+}
+
+.card-horizontal .card-body {
+    flex: 1;
+    padding: 1rem;
+}
+

@@ -1,0 +1,11 @@
+header {
+    position: fixed; /* Fixa o cabeçalho na parte superior */
+    top: 0; /* Posiciona o cabeçalho no topo da página */
+    left: 0; /* Alinha o cabeçalho à esquerda */
+    right: 0; /* Alinha o cabeçalho à direita */
+    background-color: #add8e6; /* Cor de fundo do cabeçalho alterada para #add8e6 */
+    padding: 0; /* Zera o espaçamento interno do cabeçalho */
+    height: 60px; /* Define a altura do cabeçalho */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidade */
+    z-index: 1000; /* Garante que o cabeçalho fique acima de outros elementos */
+}
